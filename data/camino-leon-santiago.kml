@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>竹孟朝聖 León→Santiago 作戰地圖</name>
+<description>住宿/拍照/蓋章三圖層。座標為約略位置，導航時點開後以名稱再搜尋最準。</description>
+<Style id="bed"><IconStyle><color>ff5e3e1d</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/blu-blank.png</href></Icon></IconStyle></Style>
+<Style id="cam"><IconStyle><color>ff05b7f2</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-blank.png</href></Icon></IconStyle></Style>
+<Style id="sel"><IconStyle><color>ffed3a7c</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-blank.png</href></Icon></IconStyle></Style>
+<Folder><name>🛏 住宿（7/8–7/20）</name>
+<Placemark><name>7/8 La Huella</name><description>San Martín del Camino·雙人€57·WhatsApp +34 640 846 063</description><styleUrl>#bed</styleUrl><Point><coordinates>-5.8066,42.4926,0</coordinates></Point></Placemark>
+<Placemark><name>7/9 Albergue MyWay</name><description>Astorga·+34 640 176 338·入住12:00–19:00</description><styleUrl>#bed</styleUrl><Point><coordinates>-6.0480,42.4600,0</coordinates></Point></Placemark>
+<Placemark><name>7/10 Refugio Gaucelmo（+Plan B La Candela）</name><description>Rabanal del Camino·不可訂·12:30排隊·寄背包不收</description><styleUrl>#bed</styleUrl><Point><coordinates>-6.2843,42.4816,0</coordinates></Point></Placemark>
+<Placemark><name>7/11 Albergue Guiana</name><description>Ponferrada·雙人€55·冷氣桑拿</description><styleUrl>#bed</styleUrl><Point><coordinates>-6.5920,42.5470,0</coordinates></Point></Placemark>
+<Placemark><name>7/12 San Nicolás el Real</name><description>Villafranca·雙人€60·WhatsApp +34 696 978 653</description><styleUrl>#bed</styleUrl><Point><coordinates>-6.8110,42.6076,0</coordinates></Point></Placemark>
+<Placemark><name>7/13 Casa Carolo</name><description>O Cebreiro·雙人€46–56·+34 982 367 168·行李寄這</description><styleUrl>#bed</styleUrl><Point><coordinates>-7.0430,42.7078,0</coordinates></Point></Placemark>
+<Placemark><name>7/14 Complexo Xacobeo</name><description>Triacastela·WhatsApp +34 982 548 037</description><styleUrl>#bed</styleUrl><Point><coordinates>-7.2340,42.7560,0</coordinates></Point></Placemark>
+<Placemark><name>7/15 Monasterio de la Magdalena</name><description>Sarria·€12·備註小房·+34 982 533 568·18:30彌撒</description><styleUrl>#bed</styleUrl><Point><coordinates>-7.4140,42.7810,0</coordinates></Point></Placemark>
+<Placemark><name>7/16 Huellas Albergue</name><description>Portomarín·Booking 9.2·check-in至19:30·+34 684 330 078</description><styleUrl>#bed</styleUrl><Point><coordinates>-7.6160,42.8078,0</coordinates></Point></Placemark>
+<Placemark><name>7/17 Valín Lama</name><description>Palas de Rei·+34 646 479 235·樓下麵包店06:00開</description><styleUrl>#bed</styleUrl><Point><coordinates>-7.8690,42.8730,0</coordinates></Point></Placemark>
+<Placemark><name>7/18 Cima do Lugar</name><description>Arzúa·Booking 9.3·雙人€40僅8間·+34 661 633 669</description><styleUrl>#bed</styleUrl><Point><coordinates>-8.1600,42.9300,0</coordinates></Point></Placemark>
+<Placemark><name>7/19 Mirador de Pedrouzo</name><description>O Pedrouzo·泳池€5·+34 686 871 215</description><styleUrl>#bed</styleUrl><Point><coordinates>-8.3620,42.9040,0</coordinates></Point></Placemark>
+<Placemark><name>7/20 Parador de Santiago</name><description>Obradoiro 廣場·€235·今天就訂</description><styleUrl>#bed</styleUrl><Point><coordinates>-8.5460,42.8820,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>📷 拍照重點</name>
+<Placemark><name>光榮之橋 Puente del Paso Honroso</name><description>7/9 清晨順光一鏡到底</description><styleUrl>#cam</styleUrl><Point><coordinates>-5.8880,42.4636,0</coordinates></Point></Placemark>
+<Placemark><name>高第主教宮 Astorga</name><description>7/9 傍晚光</description><styleUrl>#cam</styleUrl><Point><coordinates>-6.0563,42.4575,0</coordinates></Point></Placemark>
+<Placemark><name>⭐Cruz de Ferro 鐵十字</name><description>7/11 日出放石·靈魂鏡頭·wishpool直播</description><styleUrl>#cam</styleUrl><Point><coordinates>-6.3617,42.4890,0</coordinates></Point></Placemark>
+<Placemark><name>Molinaseca 羅馬橋</name><description>7/11 河邊泡腳</description><styleUrl>#cam</styleUrl><Point><coordinates>-6.5170,42.5410,0</coordinates></Point></Placemark>
+<Placemark><name>聖殿騎士城堡 Ponferrada</name><description>7/11 黃昏金光</description><styleUrl>#cam</styleUrl><Point><coordinates>-6.5937,42.5433,0</coordinates></Point></Placemark>
+<Placemark><name>寬恕之門 Villafranca</name><description>7/12 羅馬式石門</description><styleUrl>#cam</styleUrl><Point><coordinates>-6.8109,42.6083,0</coordinates></Point></Placemark>
+<Placemark><name>⭐O Cebreiro 石屋村雲海</name><description>7/13傍晚＋7/14清晨兩次機會</description><styleUrl>#cam</styleUrl><Point><coordinates>-7.0436,42.7080,0</coordinates></Point></Placemark>
+<Placemark><name>Samos 修道院（若走 Samos 線）</name><description>7/15 選項·導覽時段制</description><styleUrl>#cam</styleUrl><Point><coordinates>-7.3266,42.7318,0</coordinates></Point></Placemark>
+<Placemark><name>⭐100km 里程碑</name><description>7/16 父子比100手勢·蹲低廣角</description><styleUrl>#cam</styleUrl><Point><coordinates>-7.5834,42.7599,0</coordinates></Point></Placemark>
+<Placemark><name>Portomarín 入城階梯</name><description>7/16 水底之城</description><styleUrl>#cam</styleUrl><Point><coordinates>-7.6151,42.8073,0</coordinates></Point></Placemark>
+<Placemark><name>Castromaior 遺址</name><description>7/17 繞300m</description><styleUrl>#cam</styleUrl><Point><coordinates>-7.7150,42.8410,0</coordinates></Point></Placemark>
+<Placemark><name>Melide 章魚 Ezequiel</name><description>7/18 午餐必吃</description><styleUrl>#cam</styleUrl><Point><coordinates>-8.0150,42.9143,0</coordinates></Point></Placemark>
+<Placemark><name>⭐Monte do Gozo 歡喜山</name><description>7/20 初見三尖塔·銅雕在南側570m</description><styleUrl>#cam</styleUrl><Point><coordinates>-8.4936,42.8895,0</coordinates></Point></Placemark>
+<Placemark><name>⭐Obradoiro 廣場（終點）</name><description>7/20 抵達癱坐·先情緒後構圖</description><styleUrl>#cam</styleUrl><Point><coordinates>-8.5446,42.8806,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>✪ 蓋章重點</name>
+<Placemark><name>Virgen del Camino 聖母大殿</name><description>7/8 出León 7km</description><styleUrl>#sel</styleUrl><Point><coordinates>-5.6420,42.5800,0</coordinates></Point></Placemark>
+<Placemark><name>La Casa de los Dioses 水果攤</name><description>7/9 傳奇捐獻攤（位置約略）</description><styleUrl>#sel</styleUrl><Point><coordinates>-5.9640,42.4770,0</coordinates></Point></Placemark>
+<Placemark><name>⭐Manjarín 聖殿騎士章</name><description>7/11 全程最傳奇·放捐獻</description><styleUrl>#sel</styleUrl><Point><coordinates>-6.3850,42.4950,0</coordinates></Point></Placemark>
+<Placemark><name>Bodega del Niño</name><description>7/12 Cacabelos 酒窖章</description><styleUrl>#sel</styleUrl><Point><coordinates>-6.7230,42.5990,0</coordinates></Point></Placemark>
+<Placemark><name>⭐聖杯教堂 Santa María a Real</name><description>7/13 O Cebreiro 必蓋</description><styleUrl>#sel</styleUrl><Point><coordinates>-7.0433,42.7079,0</coordinates></Point></Placemark>
+<Placemark><name>Alto do Poio 山口酒吧</name><description>7/14 加利西亞最高點章</description><styleUrl>#sel</styleUrl><Point><coordinates>-7.1720,42.7480,0</coordinates></Point></Placemark>
+<Placemark><name>Peregrinoteca Sarria</name><description>7/15 名店特色章</description><styleUrl>#sel</styleUrl><Point><coordinates>-7.4160,42.7770,0</coordinates></Point></Placemark>
+<Placemark><name>Peruscallo 名早餐吧</name><description>7/16 回報最多的章（位置約略）</description><styleUrl>#sel</styleUrl><Point><coordinates>-7.4970,42.7830,0</coordinates></Point></Placemark>
+<Placemark><name>Boente 教堂（神父祝福章）</name><description>7/18（位置約略）</description><styleUrl>#sel</styleUrl><Point><coordinates>-8.0640,42.9270,0</coordinates></Point></Placemark>
+<Placemark><name>⭐Pilgrim's Office 最終章</name><description>7/20 領Compostela·先線上QR取號</description><styleUrl>#sel</styleUrl><Point><coordinates>-8.5474,42.8794,0</coordinates></Point></Placemark>
+<Placemark><name>Fisterra 燈塔 0,0km</name><description>7/21</description><styleUrl>#sel</styleUrl><Point><coordinates>-9.2718,42.8824,0</coordinates></Point></Placemark>
+<Placemark><name>Virxe da Barca Muxía</name><description>7/21 海岬聖殿章＋遊客中心Muxiana</description><styleUrl>#sel</styleUrl><Point><coordinates>-9.2194,43.1119,0</coordinates></Point></Placemark>
+</Folder>
+</Document>
+</kml>
