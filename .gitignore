@@ -6,3 +6,14 @@ node_modules/
 __pycache__/
 *.pyc
 .DS_Store
+
+# 含訂位碼／PIN／私人電話的私密檔：此 repo 公開（GitHub Pages），不入版控；
+# 備份副本在私有 camino-site/docs/camino-app-private/（2026-12-17）
+booking-vault.html
+camino-pack.html
+camino-print.html
+_guide_deploy/
+Camino隨身包.pdf
+camino-0701-0708.ics
+santiago-finale-guide-0720.md
+porto-finale-guide-0722-0727.md
